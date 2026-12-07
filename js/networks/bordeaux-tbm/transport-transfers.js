@@ -6,7 +6,7 @@
 // si l'IGN n'a pas répondu (estimation)]. Identifiants des stations : buildIndex(stops.js,bus-stops.js).
 
 export default {
-  generatedAt: "2026-10-23",
+  generatedAt: "2026-12-07",
   rows: [
     ["4 pavillons vers buttiniere","4 pavillons",192,[4486558,-51445,15,63,28,11,14,31,66,25]], // 4 Pavillons (vers Buttinière) ↔ 4 Pavillons
     ["4 pavillons vers rocade","4 pavillons",263,[4486531,-51515,35,137,21,-3,19,18,9,23,66,25]], // 4 Pavillons (vers Rocade) ↔ 4 Pavillons
@@ -48,11 +48,9 @@ export default {
     ["avenue de capeyron","galaxie",331,[4486725,-71018,-76,11,-24,16,-21,44,-19,11,-28,66,-23,108]], // Avenue de Capeyron ↔ Galaxie
     ["avenue de la boetie vers cimetiere du taillan","college du taillan",582,[4490971,-67191,-11,111,-48,170,-2,10,6,8,157,6,47,12,8,-10,14,11,22,-12,41,2]], // Avenue de la Boétie (vers Cimetière du Taillan) ↔ Collège du Taillan
     ["avenue de la boetie","college du taillan",561,[4490970,-67165,-14,110,-44,145,-2,10,6,8,157,6,47,12,8,-10,14,11,22,-12,41,2]], // Avenue de la Boétie ↔ Collège du Taillan
-    ["avenue de magudas","bosquets",371,[4485558,-65479,-78,-6,-5,70,-68,2,-8,194]], // Avenue de Magudas ↔ Bosquets
-    ["avenue de magudas","les pins arret de descente",486,[4485558,-65479,20,-2,-29,-50,-10,-40,65,1,6,-8,13,-129,7,-217,-19,12]], // Avenue de Magudas ↔ Les Pins (arrêt de descente)
-    ["avenue de magudas","strelitzias",323,[4485558,-65479,26,-3,10,37,22,17,1,91,40,9,-16,147]], // Avenue de Magudas ↔ Strélitzias
-    ["avenue de magudas","vercors",248,[4485558,-65479,20,-2,-39,-76,0,-14,6,0,-5,-133,25,-6]], // Avenue de Magudas ↔ Vercors
     ["avenue du truc","merignac centre mediatheque",361,[4484375,-64554,-132,-102,-65,-6,6,-73,-6,-79]], // Avenue du Truc ↔ Mérignac Centre (Médiathèque)
+    ["barbusse","jean blanc",314,[4485625,-64228,-12,-144,-173,-66]], // Barbusse ↔ Jean Blanc
+    ["barbusse","merignac barbusse",44,[4485625,-64228,-2,-43,10,2]], // Barbusse ↔ Mérignac Barbusse
     ["barriere de pessac boulevards","barriere de pessac",152,[4482574,-58996,-41,61,45,86]], // Barrière de Pessac (Boulevards) ↔ Barrière de Pessac
     ["barriere de pessac boulevards","caserne boudet",400,[4482593,-59010,-56,87,35,65,154,218]], // Barrière de Pessac (Boulevards) ↔ Caserne Boudet
     ["barriere de toulouse","taffanel",253,[4481401,-57292,-130,-61,-89,-23]], // Barrière de Toulouse ↔ Taffanel
@@ -94,8 +92,6 @@ export default {
     ["bibliotheque#1","meriadeck lateulade",542,[4483531,-58525,-21,-75,12,-4,2,-15,96,-63,9,5,10,-18,142,-26,10,122,41,-7]], // Bibliothèque ↔ Mériadeck Lateulade
     ["bibliotheque#1","patinoire",272,[4483498,-58686,17,58,9,9,96,-63,9,-23,-5,-24,-27,-50]], // Bibliothèque ↔ Patinoire
     ["bibliotheque#1","prefecture",282,[4483498,-58686,17,58,9,9,96,-63,9,5,10,-18,62,-12]], // Bibliothèque ↔ Préfecture
-    ["bierge","bruca",387,[4477279,-57719,-2,-64,-22,-67,2,-19,216,-78,-3,-13]], // Bierge ↔ Bruca
-    ["bierge","jules simon",494,[4477279,-57719,1,39,47,28,107,40,66,-85,-8,-40,-3,-60,21,-4,44,69]], // Bierge ↔ Jules Simon
     ["billaudel rue malbec","lafontaine",474,[4482486,-56355,-20,-30,167,-157,-34,-187,59,-16]], // Billaudel (rue Malbec) ↔ Lafontaine
     ["bleuets","caillou",482,[4485695,-63603,-11,-65,5,-2,72,38,236,204,5,2,5,-23]], // Bleuets ↔ Caillou
     ["bleuets","saint saens",527,[4485695,-63603,-5,-22,-31,19,-19,83,-48,122,-144,-61,-9,39,-81,-27]], // Bleuets ↔ Saint-Saëns
@@ -135,7 +131,6 @@ export default {
     ["camparian#1","bruca",466,[4477233,-57706,36,25,23,3,30,23,19,-104,5,-145,127,-43,-3,-13]], // Camparian ↔ Bruca
     ["camparian#1","jules simon",520,[4477233,-57706,36,25,23,3,22,20,120,46,66,-85,-8,-40,-3,-60,21,-4,44,69]], // Camparian ↔ Jules Simon
     ["campeyraut","bordeaux carreire",342,[4482625,-59717,-53,-64,5,-63,-15,-14,11,-16,76,-188]], // Campeyraut ↔ Bordeaux Carreire
-    ["campeyraut","privat",271,[4482625,-59717,-41,-44,-19,-31,-3,-17,-10,-3,-18,-32,-42,-44,5,-3,-44,-41]], // Campeyraut ↔ Privat
     ["campus carreire","tauzin",565,[4482225,-60604,35,59,12,78,-238,116,14,22,20,55,14,47,-1,19,29,6]], // Campus Carreire ↔ Tauzin
     ["cantinolle","cantinolle tram d",86,[4489198,-66758,24,-15,-3,-6,-42,27]], // Cantinolle ↔ Cantinolle (tram D)
     ["cap de haut","moulin a vent",205,[4488537,-63660,-28,1,63,-162,-13,-30]], // Cap de Haut ↔ Moulin à Vent
@@ -252,11 +247,9 @@ export default {
     ["domaine de la plantation","denis papin",218,[4478960,-53540,75,19,39,0,18,21,14,0,-6,21,2,37]], // Domaine de la Plantation ↔ Denis Papin
     ["domaine de la plantation","rives d arcins",488,[4478960,-53540,75,19,39,0,18,21,14,0,-7,35,37,362]], // Domaine de la Plantation ↔ Rives d'Arcins
     ["domaine de la plantation","rives d arcins rue denis papin",433,[4478960,-53540,75,19,39,0,18,21,14,0,-7,35,31,293]], // Domaine de la Plantation ↔ Rives d'Arcins (rue Denis Papin)
-    ["domaine de moulerin","domaine de muscadet",78,[4491598,-50948,57,57]], // Domaine de Moulerin ↔ Domaine de Muscadet
     ["domaine du gay","taris",472,[4485244,-48760,-21,-84,-50,-115,-38,-160,-19,-45,88,-91]], // Domaine du Gay ↔ Taris
     ["donnet","ateliers",594,[4482215,-56297,27,77,-127,145,101,106,-1,11,-78,115,-57,-31]], // Donnet ↔ Ateliers
     ["donnet","bauducheu",398,[4482215,-56297,27,77,-68,78,92,197,-3,21,-21,-21]], // Donnet ↔ Bauducheu
-    ["dorgeles#1","rene coty",314,[4484364,-65363,-123,2,-101,-9,-12,-13,-12,11,-27,2]], // Dorgelès ↔ René Coty
     ["doyen brus","village 2",550,[4480118,-60960,-23,15,-3,-11,-11,-8,-15,-169,5,-33,15,-39,37,-38,158,-74,29,68]], // Doyen Brus ↔ Village 2
     ["dubedout","auditorium de floirac",360,[4484700,-51146,19,195,39,254]], // Dubedout ↔ Auditorium de Floirac
     ["ducasse","stade daugere",210,[4488327,-59366,31,-21,7,10,12,-3,51,80,46,42]], // Ducasse ↔ Stade Daugère
@@ -300,7 +293,7 @@ export default {
     ["francois bordes","piscine universitaire",535,[4480353,-60687,-96,-64,-8,21,-44,-18,-104,-100,-23,-2,-23,95,-54,101]], // François Bordes ↔ Piscine Universitaire
     ["franklin","peydavant",441,[4479895,-58658,-11,153,5,10,97,12,9,-6,7,7,97,-11,60,-24]], // Franklin ↔ Peydavant
     ["frankton","pepinieres",528,[4490740,-62190,51,-60,26,-9,113,-83,13,31,17,17,-6,26,13,9,3,-13,15,2,102,27,4,-62]], // Frankton ↔ Pépinières
-    ["freres robinson","centre des impots",277,[4485121,-65540,153,9,94,20]], // Frères Robinson ↔ Centre des Impôts
+    ["freres robinson","centre des impots",340,[4485121,-65540,153,9,94,20]], // Frères Robinson ↔ Centre des Impôts
     ["g faure","jeunesse",406,[4485156,-63455,19,-159,-153,-53,17,-95,-21,-15]], // G. Fauré ↔ Jeunesse
     ["g faure","trianon",279,[4485156,-63455,19,-159,34,-186]], // G. Fauré ↔ Trianon
     ["gadret","bords de jalles",135,[4488751,-70425,65,6,2,15,8,7,-4,50]], // Gadret ↔ Bords de Jalles
@@ -340,11 +333,9 @@ export default {
     ["gare saint jean sous la halle","meca",557,[4482603,-55722,22,-3,-5,34,8,9,61,23,36,-12,6,12,30,21,35,39,127,105,-54,128]], // Gare Saint-Jean (sous la Halle) ↔ MECA
     ["gare saint jean sous la halle","meca paludate",559,[4482603,-55722,22,-3,-5,34,8,9,61,23,36,-12,6,12,30,21,35,39,127,105,-55,130]], // Gare Saint-Jean (sous la Halle) ↔ MECA (Paludate)
     ["gare saint jean sous la halle","meca terres de borde",528,[4482603,-55722,22,-3,-5,34,8,9,61,23,36,-12,6,12,30,21,35,39,127,105,-25,54,-34,-4]], // Gare Saint-Jean (sous la Halle) ↔ MECA (Terres de Borde)
-    ["gare saint jean","ateliers",491,[4482433,-55771,-31,-20,-5,-15,-13,2,-153,-152,-5,7,-11,-9,-78,115,-55,-30]], // Gare Saint-Jean ↔ Ateliers
     ["gare saint jean","bauducheu",261,[4482433,-55771,-31,-20,-5,-15,-13,2,-141,-140]], // Gare Saint-Jean ↔ Bauducheu
     ["gare saint jean","gare saint jean rue saint vincent de paul",80,[4482593,-55722,29,-1,27,-24]], // Gare Saint-Jean ↔ Gare Saint-Jean (rue Saint-Vincent de Paul)
     ["gare saint jean","gare saint jean sous la halle",17,[4482593,-55722,10,0]], // Gare Saint-Jean ↔ Gare Saint-Jean (sous la Halle)
-    ["gare saint jean","meca terres de borde",366,[4482728,-55689,-3,18,6,12,192,165,-25,54,-34,-4]], // Gare Saint-Jean ↔ MECA (Terres de Borde)
     ["gare saint jean","terres de borde",487,[4482433,-55771,-43,-7,-50,231,-10,23,-18,13,-120,2,-7,12,-8,70]], // Gare Saint-Jean ↔ Terres de Borde
     ["gavinies","barriere saint augustin",421,[4483300,-59310,-23,-79,52,-30,-6,-362]], // Gaviniès ↔ Barrière Saint-Augustin
     ["gay lussac","blancherie",231,[4484971,-49731,-19,11,-17,-2,-24,-24,-36,-104,-20,-77]], // Gay Lussac ↔ Blancherie
@@ -366,22 +357,17 @@ export default {
     ["gravieres","lycee elie faure",430,[4487275,-52029,-32,-9,-3,16,-15,21,-32,155,-55,165,-9,13,-17,1,-39,-32]], // Gravières ↔ Lycée Elie Faure
     ["halte ter la gorp","halte ter coty",262,[4492830,-49738,14,11,13,25,44,167,9,52,-21,34]], // Halte TER La Gorp ↔ Halte TER Coty
     ["hautefort","4 pavillons",414,[4487030,-51295,-13,54,-151,-34,-95,-16,-16,5,-62,-17]], // Hautefort ↔ 4 Pavillons
-    ["henri barbusse","jean blanc",322,[4485625,-64218,-12,-154,-173,-66]], // Henri Barbusse ↔ Jean Blanc
-    ["henri barbusse","merignac barbusse",53,[4485625,-64218,-2,-53,10,2]], // Henri Barbusse ↔ Mérignac Barbusse
     ["hippodrome","avenue du taillan",326,[4487370,-63023,-47,-203,-32,-67,-11,-13,-14,6,-30,63]], // Hippodrome ↔ Avenue du Taillan
-    ["hopital pellegrin","bordeaux carreire",434,[4483009,-60459,4,73,-21,63,-82,2,-26,48,-19,18,-124,74]], // Hôpital Pellegrin ↔ Bordeaux Carreire
     ["hopital pellegrin","hopital pellegrin entree est",11,[4483009,-60459,0,10]], // Hôpital Pellegrin ↔ Hôpital Pellegrin (Entrée Est)
     ["hopital pellegrin","hopital pellegrin grand maurian",127,[4483025,-60457,0,24,54,-30,11,3,-9,37]], // Hôpital Pellegrin ↔ Hôpital Pellegrin (Grand Maurian)
-    ["hopital pellegrin","terminus hopital pellegrin entree est",367,[4483009,-60459,4,73,-21,63,-82,2,-31,44,-90,50]], // Hôpital Pellegrin ↔ Terminus Hôpital Pellegrin (Entrée Est)
+    ["hopital pellegrin","terminus hopital pellegrin entree est",274,[4483000,-60350,-8,27,-82,2,-31,44,-90,50]], // Hôpital Pellegrin ↔ Terminus Hôpital Pellegrin (Entrée Est)
     ["hopital saint andre","albret",286,[4483289,-57804,-88,13,51,-223]], // Hôpital Saint-André ↔ Albret
     ["horizons bleus","moulin a vent",413,[4488822,-63723,-235,51,-7,-128,-21,-51]], // Horizons Bleus ↔ Moulin à Vent
     ["hotel de police","alphonse dupeux",410,[4483376,-58835,-259,101,-61,-111]], // Hôtel de Police ↔ Alphonse Dupeux
     ["hotel de police","bibliotheque#1",185,[4483462,-58760,43,141,10,-9,-17,-58]], // Hôtel de Police ↔ Bibliothèque
     ["hotel de police","patinoire",156,[4483494,-58871,41,-14,62,106]], // Hôtel de Police ↔ Patinoire
     ["hotel de police","prefecture",310,[4483494,-58871,41,-14,81,138,13,42,10,10,62,-12]], // Hôtel de Police ↔ Préfecture
-    ["hotel de ville merignac","dorgeles#1",447,[4484408,-65825,-28,110,-23,28,-39,142,-9,10,9,14,8,163,38,-5]], // Hôtel de Ville Mérignac ↔ Dorgelès
     ["hotel de ville merignac","jean mace",458,[4484408,-65825,11,-46,-3,-36,14,-55,-51,3,-51,-18,-73,-64,-52,-33,-14,85]], // Hôtel de Ville Mérignac ↔ Jean Macé
-    ["hotel de ville merignac","mairie de merignac",480,[4484412,-65837,6,-43,5,-3,60,20,40,41,52,28,8,10,-4,8,27,20,-39,104,57,46,-16,37]], // Hôtel de Ville Mérignac ↔ Mairie de Mérignac
     ["hotel de ville merignac","nungesser et coli",537,[4484408,-65825,-28,110,-23,28,-42,148,-62,2,-8,52,-21,3,-80,-40,7,-68]], // Hôtel de Ville Mérignac ↔ Nungesser et Coli
     ["hotel de ville merignac","tassigny#1",518,[4484412,-65837,7,-34,-3,-36,14,-55,94,20,82,44,118,86,33,-64]], // Hôtel de Ville Mérignac ↔ Tassigny
     ["hotel de ville","galerie des beaux arts",532,[4483726,-57717,-12,-126,-8,-32,11,-17,23,-6,2,-9,-22,-217,158,-53]], // Hôtel de Ville ↔ Galerie des Beaux Arts
@@ -397,7 +383,6 @@ export default {
     ["jaubert","cardinal",317,[4480741,-62691,-44,-93,-12,-9,-39,44,-54,91,-50,39]], // Jaubert ↔ Cardinal
     ["jaubert","cimetiere",457,[4480754,-62664,43,88,32,-28,117,-75,133,145]], // Jaubert ↔ Cimetière
     ["jaubert","rosa bonheur",262,[4480741,-62691,-52,-113,-40,-138,31,-22]], // Jaubert ↔ Rosa Bonheur
-    ["jean blanc","barbusse",314,[4485440,-64438,173,66,12,144]], // Jean Blanc ↔ Barbusse
     ["jean blanc","leon blum#0",439,[4485426,-64443,-171,-75,2,303]], // Jean Blanc ↔ Léon Blum
     ["jean blanc","merignac barbusse",291,[4485440,-64438,173,66,10,101,10,2]], // Jean Blanc ↔ Mérignac Barbusse
     ["jean hameau","sousa mendes",584,[4486802,-57091,19,44,-4,7,-122,-287,-167,103,-3,23,-14,5,-9,40]], // Jean Hameau ↔ Sousa Mendès
@@ -417,7 +402,6 @@ export default {
     ["jeanne d arc#0","barriere de pessac boulevards",332,[4482384,-59189,4,-4,145,258,41,-61]], // Jeanne d'Arc ↔ Barrière de Pessac (Boulevards)
     ["jeanne d arc#0","boulevard george v",489,[4482384,-59189,4,-4,145,258,-3,23,-124,192]], // Jeanne d'Arc ↔ Boulevard George V
     ["jeanne d arc#1","durcy",518,[4480292,-54562,-22,-28,-54,89,-151,110,-80,82,-37,-103]], // Jeanne d'Arc ↔ Durcy
-    ["joliot curie#0","merignac centre mediatheque",250,[4484118,-65117,-3,36,16,28,45,233]], // Joliot Curie ↔ Mérignac Centre (Médiathèque)
     ["joliot curie#0","parc du chateau",443,[4484122,-65253,9,-95,-25,-15,-161,-3,-2,-6,-60,49,-21,9,-30,40]], // Joliot Curie ↔ Parc du Château
     ["joliot curie#0","rene coty",137,[4484122,-65253,9,-95,-13,-6,-2,-18,-27,2]], // Joliot Curie ↔ René Coty
     ["joliot curie#1","toutaud",397,[4489520,-51374,-101,-9,-3,-143,9,-114,-2,-31,-47,23]], // Joliot Curie ↔ Toutaud
@@ -426,7 +410,7 @@ export default {
     ["jouhaux","peylanne",494,[4480176,-57519,37,18,13,-223,119,-18,-2,-51,28,-113]], // Jouhaux ↔ Peylanne
     ["jules ferry#0","anatole france#1",312,[4484495,-53227,30,-102,20,-6,73,-231]], // Jules Ferry ↔ Anatole France
     ["jules ferry#0","entre deux mers",103,[4484495,-53227,9,-23,1,9,16,13,22,-63]], // Jules Ferry ↔ Entre-Deux-Mers
-    ["jules ferry#0","rosa parks",332,[4484443,-53140,-65,73,-16,8,-198,-6]], // Jules Ferry ↔ Rosa Parks
+    ["jules ferry#0","rosa parks",389,[4484443,-53140,-65,73,-16,8,-198,-6]], // Jules Ferry ↔ Rosa Parks
     ["kennedy vers buttiniere","pierre loti",177,[4486746,-50758,42,110,-8,12,-9,-23,-38,17]], // Kennedy (vers Buttinière) ↔ Pierre Loti
     ["kennedy vers rocade","pierre loti",56,[4486733,-50698,12,50,-12,6]], // Kennedy (vers Rocade) ↔ Pierre Loti
     ["kennedy vers rocade","plaisance#1",394,[4486733,-50698,12,50,-119,50,-146,-24,-40,-28]], // Kennedy (vers Rocade) ↔ Plaisance
@@ -455,10 +439,6 @@ export default {
     ["la morandiere av de magudas","gestform",392,[4485812,-67818,0,64,-13,35,-86,74,-24,8,-27,-4,-121,-42]], // La Morandière (av de Magudas) ↔ Gestform
     ["la morandiere av de magudas","la morandiere rue de la morandiere",186,[4485817,-67853,12,72,17,28,87,-6]], // La Morandière (av de Magudas) ↔ La Morandière (rue de La Morandière)
     ["la morandiere rue de la morandiere","betnoms",453,[4485933,-67759,-76,9,-28,-15,-17,11,-5,-149,3,-66,39,-170]], // La Morandière (rue de La Morandière) ↔ Betnoms
-    ["la morandiere","betnoms",386,[4485768,-67689,31,-30,13,-35,-5,-149,3,-66,39,-170]], // La Morandière ↔ Betnoms
-    ["la morandiere","gestform",266,[4485768,-67689,-55,44,-31,8,-141,-46]], // La Morandière ↔ Gestform
-    ["la morandiere","la morandiere av de magudas",126,[4485768,-67689,22,-17,18,-31,6,-31,-2,-50]], // La Morandière ↔ La Morandière (av de Magudas)
-    ["la morandiere","la morandiere rue de la morandiere",202,[4485768,-67689,32,-21,38,2,23,-33,18,-10,54,-8]], // La Morandière ↔ La Morandière (rue de La Morandière)
     ["la morlette","calmette#0",420,[4485487,-51804,-23,57,-18,1,-3,34,-27,36,-3,18,-145,-37,-18,-12,-68,-19]], // La Morlette ↔ Calmette
     ["la morlette","cassagne",247,[4485487,-51804,-23,57,-18,1,-3,34,-27,36,-3,18,-80,-23]], // La Morlette ↔ Cassagne
     ["la morlette","jean zay",316,[4485487,-51804,-26,69,-10,58,-17,19,6,59,-22,168]], // La Morlette ↔ Jean zay
@@ -568,7 +548,6 @@ export default {
     ["mairie de talence","berteaux",448,[4480878,-58737,4,-41,15,-6,10,13,28,-70,64,1,1,-29,22,5,1,-28,15,1,1,-27,13,1,-7,160]], // Mairie de Talence ↔ Berteaux
     ["mairie du bouscat","8 mai 1945#2",369,[4486564,-60515,48,-49,136,272,-28,33]], // Mairie du Bouscat ↔ 8 Mai 1945
     ["maison calixte camelle","belvedere",550,[4483671,-55587,-82,136,-68,129,13,6,86,99,-56,61,-23,20,-5,-5,-9,7,13,13]], // Maison Calixte Camelle ↔ Belvédère
-    ["maison calixte camelle","stalingrad sem",295,[4483743,-55684,124,-190,-14,-21,-2,-24,36,-30]], // Maison Calixte Camelle ↔ Stalingrad (Sem)
     ["malbec","kyrie",460,[4482345,-56626,-125,-236,10,-47,95,-163,19,8]], // Malbec ↔ Kyrié
     ["malbec","lafontaine",321,[4482394,-56597,54,-23,114,-97,96,-28]], // Malbec ↔ Lafontaine
     ["manaud","bordeaux plage",283,[4487627,-58152,10,200,76,-1,6,-11,10,1,7,-19]], // Manaud ↔ Bordeaux Plage
@@ -613,7 +592,6 @@ export default {
     ["meriadeck","prefecture",276,[4483813,-58508,-8,-93,-14,2,-10,-122,-80,14]], // Mériadeck ↔ Préfecture
     ["meriadeck","saint bruno hotel de region",360,[4483813,-58508,-20,-245,-20,-100,73,-18]], // Mériadeck ↔ Saint-Bruno - Hôtel de Région
     ["meriadeck","saint seurin",521,[4483819,-58433,13,138,314,-53,-6,-76]], // Mériadeck ↔ Saint-Seurin
-    ["merignac barbusse","barbusse",44,[4485633,-64269,-10,-2,2,43]], // Mérignac Barbusse ↔ Barbusse
     ["merignac centre","dupuy verdun",250,[4484140,-64675,38,13,-51,252]], // Mérignac Centre ↔ Dupuy-Verdun
     ["merignac centre","joliot curie#0",400,[4484145,-64693,36,9,2,-92,-52,-277,-16,-28,3,-36]], // Mérignac Centre ↔ Joliot Curie
     ["merignac centre","merignac centre mediatheque",144,[4484145,-64693,36,9,2,-75,-5,-55]], // Mérignac Centre ↔ Mérignac Centre (Médiathèque)
@@ -644,13 +622,11 @@ export default {
     ["nougueys","mairie de floirac",219,[4482935,-52851,83,128,19,-11,53,-3]], // Nougueys ↔ Mairie de Floirac
     ["nougueys","mascaret",319,[4482929,-52860,-47,-67,-15,18,-15,-16,-15,-1,-41,19,-23,-49,-46,50,-13,-27]], // Nougueys ↔ Mascaret
     ["nouzarede","martyrs de la resistance",283,[4480934,-56231,-69,50,-68,76,-12,27,-2,34,-11,7,-3,42]], // Nouzarède ↔ Martyrs de la Résistance
-    ["nungesser et coli","dorgeles#1",428,[4484151,-65590,-18,194,7,26,164,12,60,-5]], // Nungesser et Coli ↔ Dorgelès
     ["nungesser et coli","rene coty",211,[4484145,-65592,-20,209,-9,11,-27,2]], // Nungesser et Coli ↔ René Coty
     ["pacaris","benedigues",345,[4479714,-58019,40,-62,17,-13,10,-29,91,-137,10,-4,32,-71]], // Pacaris ↔ Bénédigues
     ["pacaris","montherlant",211,[4479714,-58019,48,-70,-13,-15,-99,-42]], // Pacaris ↔ Montherlant
     ["pacaris","montherlant rue racine",170,[4479714,-58019,48,-70,-13,-15,-64,-27]], // Pacaris ↔ Montherlant (rue Racine)
     ["palais de justice","albret",426,[4483626,-58197,-3,-33,-13,-15,-199,41,-48,-87,-56,35]], // Palais de Justice ↔ Albret
-    ["palais de justice","galerie des beaux arts",190,[4483711,-58121,167,-56]], // Palais de Justice ↔ Galerie des Beaux Arts
     ["palais de justice","gambetta meriadeck",336,[4483711,-58121,130,-41,-9,-133,73,-14]], // Palais de Justice ↔ Gambetta Mériadeck
     ["palais de justice","gambetta meriadeck terminus",518,[4483711,-58121,196,-66,-17,-108,47,-10,-16,-166,20,-4]], // Palais de Justice ↔ Gambetta Mériadeck (Terminus)
     ["palais de justice","meriadeck",369,[4483711,-58121,130,-41,-9,-133,-13,-2,-10,-127]], // Palais de Justice ↔ Mériadeck
@@ -742,6 +718,7 @@ export default {
     ["prefecture","gambetta meriadeck",523,[4483701,-58707,80,-14,38,424,86,-12]], // Préfecture ↔ Gambetta Mériadeck
     ["prefecture","gambetta meriadeck terminus",458,[4483701,-58707,80,-14,10,122,117,-21,13,149,20,-4]], // Préfecture ↔ Gambetta Mériadeck (Terminus)
     ["prefecture","meriadeck lateulade",232,[4483701,-58707,80,-14,10,122,41,-7]], // Préfecture ↔ Mériadeck Lateulade
+    ["privat","campeyraut",153,[4482528,-59843,14,21,20,13,3,17,19,31,41,44]], // Privat ↔ Campeyraut
     ["professeur vincent","sourdis",417,[4488582,-52110,0,87,-18,89,-15,-16,4,-66,-9,-34,-41,-64,-47,-24,-42,14]], // Professeur Vincent ↔ Sourdis
     ["proust","eglise de saint medard",322,[4489747,-71919,-31,83,-16,25,-13,7,-83,23,-53,2,-3,-68]], // Proust ↔ Eglise de Saint-Médard
     ["proust","gare routiere av du gal de gaulle",326,[4489792,-72013,5,-99,-34,-157,-8,-2,-73,74]], // Proust ↔ Gare Routière (av du Gal de Gaulle)
@@ -762,6 +739,7 @@ export default {
     ["rebedech","mairie de floirac",495,[4483292,-52316,-22,-72,-17,-30,-111,-111,-50,-110,89,-137]], // Rébédech ↔ Mairie de Floirac
     ["rene coty pasteur","halte ter coty",254,[4492762,-49184,49,-83,78,-182]], // René Coty (Pasteur) ↔ Halte TER Coty
     ["republique#1","albret",318,[4483467,-57997,-5,-41,-210,72,-8,-10,8,-38]], // République ↔ Albret
+    ["residence crespy","mairie de talence",396,[4480589,-58648,73,31,14,-5,7,10,30,-9,152,5,10,-98]], // Résidence Crespy ↔ Mairie de Talence
     ["residence le chateau","college niki de saint phalle",358,[4477974,-57283,-28,164,1,21,8,27,13,0,99,161]], // Résidence Le Château ↔ Collège Niki de Saint Phalle
     ["residence meignan","emile zola",460,[4490334,-50928,29,14,-3,16,28,99,2,39,50,80,-84,217,12,9]], // Résidence Meignan ↔ Emile Zola
     ["residence meignan","place meignan",192,[4490323,-50933,-25,-12,-18,9,-48,164]], // Résidence Meignan ↔ Place Meignan
@@ -820,7 +798,7 @@ export default {
     ["seguineau","cours d ornano",449,[4483501,-60988,-82,-44,5,-24,-7,-15,-77,-44,-18,-18,-65,-130,17,-91]], // Seguineau ↔ Cours d'Ornano
     ["seguineau","eglise saint augustin",324,[4483501,-60988,-204,-98,-24,-29,-17,-4,-11,33]], // Seguineau ↔ Eglise Saint-Augustin
     ["sembat#1","belvedere",370,[4483340,-54978,16,-33,-6,-6,13,-25,-1,-9,57,-115,16,-53,105,98]], // Sembat ↔ Belvédère
-    ["simone veil rive gauche","cite sncf",368,[4482050,-54219,-161,-304,-4,7,-33,-62]], // Simone-Veil (Rive Gauche) ↔ Cité SNCF
+    ["simone veil rive gauche","cite sncf",377,[4482050,-54219,-161,-304,-4,7,-33,-62]], // Simone-Veil (Rive Gauche) ↔ Cité SNCF
     ["simone veil rive gauche","pont simone veil rive gauche",128,[4482050,-54219,-30,-59,-9,9,30,61]], // Simone-Veil (Rive Gauche) ↔ Pont Simone Veil (Rive Gauche)
     ["simone veil#0","le grand caillou",526,[4487978,-63698,-14,41,37,49,104,-140,24,10,170,113,-3,-45]], // Simone Veil ↔ Le Grand Caillou
     ["somme","fenelon",397,[4490645,-51713,72,-6,39,18,7,-6,159,167,15,-16,7,-21]], // Somme ↔ Fénelon
@@ -828,11 +806,10 @@ export default {
     ["sourdis","brutails",588,[4488414,-52124,-21,15,-22,-2,-36,-46,-39,-67,-8,-38,8,-10,17,-98,-15,-65,22,-9,7,13,44,17,30,27,23,-7,15,4,-6,45,18,22]], // Sourdis ↔ Brutails
     ["stade chaban delmas","barriere saint augustin",191,[4483207,-59846,117,-11,-1,76]], // Stade Chaban Delmas ↔ Barrière Saint-Augustin
     ["stade chaban delmas","campeyraut",394,[4483040,-59684,-17,26,-10,-4,-30,45,-50,-65,-72,108,-65,-111]], // Stade Chaban Delmas ↔ Campeyraut
+    ["stade chaban delmas","hopital pellegrin",413,[4483127,-59913,-76,-324,-3,-18,6,-27,-3,-7,-47,-14,-3,-17,-9,-3,8,-27]], // Stade Chaban Delmas ↔ Hôpital Pellegrin
     ["stade chaban delmas","hopital pellegrin entree est",436,[4483127,-59913,-76,-324,0,-52,-75,-26,-32,13]], // Stade Chaban Delmas ↔ Hôpital Pellegrin (Entrée Est)
     ["stade chaban delmas","xaintrailles",353,[4483040,-59684,-216,326]], // Stade Chaban Delmas ↔ Xaintrailles
     ["stalingrad rue de la benauge","stalingrad tram a",288,[4483949,-55885,-20,-69,54,-65,13,13,21,-25,-9,-18,11,-15,39,63]], // Stalingrad (rue de la Benauge) ↔ Stalingrad (Tram A)
-    ["stalingrad sem","stalingrad rue de la benauge",208,[4483887,-55949,-36,30,2,24,14,21,34,-37,21,-8,20,9,7,25]], // Stalingrad (Sem) ↔ Stalingrad (rue de la Benauge)
-    ["stalingrad","stalingrad sem",206,[4483948,-55888,-6,-22,-20,-9,-21,8,-34,37,-14,-21,-2,-24,36,-30]], // Stalingrad ↔ Stalingrad (Sem)
     ["stalingrad","stalingrad tram a",34,[4484038,-56033,20,32]], // Stalingrad ↔ Stalingrad (Tram A)
     ["strelitzias","bosquets",527,[4485638,-65161,4,-36,-100,8,-13,11,-59,8,-7,-13,-1,-21,4,-21,13,-13,-2,-46,-17,-2,-2,-45,-54,5,-5,107]], // Strélitzias ↔ Bosquets
     ["talence centre forum cote esplanade","berteaux",329,[4481136,-59106,-70,-10,-4,8,-9,88,-8,218]], // Talence Centre-Forum (côté Esplanade) ↔ Berteaux
@@ -886,8 +863,7 @@ export default {
     ["urssaf","centre de formation du lac",497,[4487569,-57947,144,-6,9,18,-10,92,-1,79,10,43,-1,20,58,140]], // URSSAF ↔ Centre de Formation du Lac
     ["vassivey","rue de macau",415,[4495249,-60945,-2,46,6,14,-16,33,41,206,147,-29]], // Vassivey ↔ Rue de Macau
     ["vercors","les pins av magudas",285,[4485565,-65710,69,-16,55,-38,15,-3,24,-150]], // Vercors ↔ Les Pins (av Magudas)
-    ["verdun#0","ferme de bauge",489,[4477116,-58219,24,75,8,3,178,-194,68,79,12,2,-8,-63]], // Verdun ↔ Ferme de Baugé
-    ["verdun#1","avenue d eysines",95,[4486059,-61218,3,-27,-8,-17,-50,-10]], // Verdun ↔ Avenue d'Eysines
+    ["verdun","avenue d eysines",95,[4486059,-61218,3,-27,-8,-17,-50,-10]], // Verdun ↔ Avenue d'Eysines
     ["vergne bricaud","richaud",237,[4489094,-56115,-32,1,-30,-16,-105,-148]], // Vergne-Bricaud ↔ Richaud
     ["victoire","costedoat",387,[4483118,-57412,12,-57,-15,-28,-25,-77,-7,-261,32,20]], // Victoire ↔ Costedoat
     ["victoire","hopital saint andre",411,[4483118,-57412,83,-379,88,-13]], // Victoire ↔ Hôpital Saint-André
@@ -913,7 +889,6 @@ export default {
     ["francois bordes","enseirb",626], // François Bordes ↔ Enseirb
     ["arts metiers","enseirb",616], // Arts & Métiers ↔ Enseirb
     ["peixotto","noailles",618], // Peixotto ↔ Noailles
-    ["gare saint jean","gare saint jean hall 3",670], // Gare Saint-Jean ↔ Gare Saint-Jean (Hall 3)
     ["emile counord","gaussen",664], // Emile Counord ↔ Gaussen
     ["carriet","maison de convalescence",975], // Carriet ↔ Maison de Convalescence
     ["carriet","professeur vincent",622], // Carriet ↔ Professeur Vincent
@@ -923,7 +898,6 @@ export default {
     ["eysines centre","sirtema",632], // Eysines Centre ↔ Sirtema
     ["polyclinique bordeaux nord","rigal",724], // Polyclinique Bordeaux Nord ↔ Rigal
     ["rue de la paix#1","terrefort#1",615], // Rue de la Paix ↔ Terrefort
-    ["olympiades","mairie de merignac",637], // Olympiades ↔ Mairie de Mérignac
     ["pradas","merignac soleil porte 4",623], // Pradas ↔ Mérignac Soleil (Porte 4)
     ["college emile zola","jean jaures rue de la morandiere",695], // Collège Emile Zola ↔ Jean Jaurès (rue de la Morandière)
     ["le poteau","vendangeurs",1633], // Le Poteau ↔ Vendangeurs
@@ -970,10 +944,12 @@ export default {
     ["goujon","parc de feydit",812], // Goujon ↔ Parc de Feydit
     ["lafontaine","lycee gustave eiffel",621], // Lafontaine ↔ Lycée Gustave Eiffel
     ["duplantier","stade suzon",647], // Duplantier ↔ Stade Suzon
+    ["peixotto cote mairie","mairie de talence",649], // Peixotto (côté Mairie) ↔ Mairie de Talence
     ["russel","les compagnons",931], // Russel ↔ Les Compagnons
     ["la vigne","parc du peyrou",1091], // La Vigne ↔ Parc du Peyrou
     ["fragonard","caillou",627], // Fragonard ↔ Caillou
     ["peixotto tram b","noailles",747], // Peixotto (Tram B) ↔ Noailles
+    ["peixotto cote universite","mairie de talence",655], // Peixotto (côté Université) ↔ Mairie de Talence
     ["cassin","becquerel",611], // Cassin ↔ Becquerel
     ["parc sourreil","verlaine",835], // Parc Sourreil ↔ Verlaine
     ["parc sourreil","charles de gaulle",923], // Parc Sourreil ↔ Charles de Gaulle
